@@ -35,7 +35,7 @@
     "clear": "rm -rf node_modules dist"
   },
   "engines": {
-    "node": ">=24.14.1"
+    "node": ">=26.14.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
